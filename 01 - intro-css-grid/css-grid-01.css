@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.gridContainer{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    /* row-gap: 10px;
+    column-gap: 15px; */
+    gap: 10px 15px;
+    justify-items: end;
+    
+}
+
+
+.gridItem{
+    background-color: blueviolet;
+    /* padding: 20px;
+    margin: 15px; */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* body {
+    height: 100vh;
+    background: #302e2f;
+
+    background: rgba(237, 83, 175, 0.1);
+    background: linear-gradient(90deg, rgba(129, 19, 103, 0.3) 51%, rgba(190, 82, 130, 0.3) 12%), url(/pexels-studio-lichtfang-2152913672-34064204.jpg); 
+    
+    background-size: cover; */
+    
+    /* height: 100vh;
+    background: url(/pexels-studio-lichtfang-2152913672-34064204.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+
+/* .sol{
+    width: 200px;
+    height: 200px;
+    background: #c3b822;
+    background: radial-gradient(circle, rgba(195, 184, 34, 1) 0%, rgba(54, 53, 47, 1) 100%);
+    border-radius: 50%;
+    box-shadow: rgba(255, 252, 127);
+    position: absolute;
+    left: 1200px;
+    top: 30px;
+}    */
+
+/* .nuvem-01, .nuvem-02, .nuvem-03{
+    display: inline-block;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 25px;
+    background-color: #2196F3;
+    margin-top: 8px;
+} */
